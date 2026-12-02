@@ -63,6 +63,7 @@ GOV.UK:
   - alphagov/govuk-graphql
   - alphagov/govuk-helm-charts
   - alphagov/govuk-infrastructure
+  - alphagov/govuk-rfcs
   - alphagov/govuk-sli-collector
   - alphagov/govuk_content_item_loader
   - alphagov/govuk_message_queue_consumer
