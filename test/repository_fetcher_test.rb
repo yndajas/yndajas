@@ -1,74 +1,12 @@
 # frozen_string_literal: true
 
 require "test_helper"
-require "commits_by_repository"
+require "repository_fetcher"
+require "support/fake_github_graphql_client"
 
-# Answers contribution queries for any window from per-day commit counts,
-# returning at most `max_repositories` repositories per query, like the
-# `maxRepositories` argument (capped at 100) does
-class FakeGitHubGraphQLClient
-  attr_reader :windows_queried
-
-  def initialize(commits_by_day:, max_repositories: 100)
-    @commits_by_day = commits_by_day
-    @max_repositories = max_repositories
-    @windows_queried = []
-  end
-
-  def query(_query, variables)
-    collection = if variables.key?("from")
-      window(
-        Date.parse(variables.fetch("from")),
-        Date.parse(variables.fetch("to")),
-      )
-    else
-      { "contributionYears" => @commits_by_day.keys.map(&:year).uniq }
-    end
-
-    { "user" => { "contributionsCollection" => collection } }
-  end
-
-  private
-
-  def window(first_day, last_day)
-    @windows_queried << [first_day, last_day]
-    commit_counts = Hash.new(0)
-
-    @commits_by_day.each do |day, commit_counts_on_day|
-      next unless day.between?(first_day, last_day)
-
-      commit_counts_on_day.each do |full_name, commit_count|
-        commit_counts[full_name] += commit_count
-      end
-    end
-
-    {
-      "totalRepositoriesWithContributedCommits" => commit_counts.length,
-      "commitContributionsByRepository" =>
-        commit_counts.first(@max_repositories).map do |full_name, count|
-          owner, name = full_name.split("/")
-          {
-            "repository" => {
-              "name" => name,
-              "owner" => { "login" => owner },
-              "url" => "https://github.com/#{full_name}",
-            },
-            "contributions" => { "totalCount" => count },
-          }
-        end,
-    }
-  end
-end
-
-describe CommitsByRepository do
+describe RepositoryFetcher do
   def fetch(client, today: Date.new(2024, 12, 31))
-    CommitsByRepository.new(login: "yndajas", client:, today:).repositories
-  end
-
-  def full_names(repositories)
-    repositories.map do |repository|
-      "#{repository['org']}/#{repository['name']}"
-    end
+    RepositoryFetcher.new(login: "yndajas", client:, today:).fetch
   end
 
   def commit_counts_by_name(repositories)
@@ -77,7 +15,7 @@ describe CommitsByRepository do
     end
   end
 
-  describe "#repositories" do
+  describe "#fetch" do
     it "records each repository's org, name, and URL" do
       client = FakeGitHubGraphQLClient.new(
         commits_by_day: { Date.new(2024, 1, 10) => { "alphagov/signon" => 1 } },
@@ -123,43 +61,6 @@ describe CommitsByRepository do
       assert_equal "2024-03", repository["latest_commit_month"]
     end
 
-    it "orders by the latest year's commits, then earlier years'" do
-      client = FakeGitHubGraphQLClient.new(
-        commits_by_day: {
-          Date.new(2023, 6, 1) => {
-            "yndajas/older" => 10,
-            "yndajas/steady" => 1,
-          },
-          Date.new(2024, 6, 1) => {
-            "yndajas/recent" => 2,
-            "yndajas/steady" => 2,
-          },
-        },
-      )
-
-      assert_equal(
-        ["yndajas/steady", "yndajas/recent", "yndajas/older"],
-        full_names(fetch(client)),
-      )
-    end
-
-    it "orders by name when commit counts match" do
-      client = FakeGitHubGraphQLClient.new(
-        commits_by_day: {
-          Date.new(2024, 1, 10) => {
-            "yndajas/b" => 1,
-            "yndajas/a" => 1,
-            "dxw/c" => 1,
-          },
-        },
-      )
-
-      assert_equal(
-        ["dxw/c", "yndajas/a", "yndajas/b"],
-        full_names(fetch(client)),
-      )
-    end
-
     it "stops at the current month" do
       client = FakeGitHubGraphQLClient.new(
         commits_by_day: { Date.new(2024, 1, 10) => { "alphagov/signon" => 1 } },
@@ -203,7 +104,7 @@ describe CommitsByRepository do
           max_repositories: 1,
         )
 
-        assert_raises(CommitsByRepository::TooManyRepositoriesError) do
+        assert_raises(RepositoryFetcher::TooManyRepositoriesError) do
           fetch(client)
         end
       end

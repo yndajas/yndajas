@@ -4,7 +4,7 @@ require "date"
 
 # Counts a GitHub user's commits to each repository, from the commit
 # contributions GitHub records on their profile
-class CommitsByRepository
+class RepositoryFetcher
   class TooManyRepositoriesError < StandardError; end
 
   YEARS_QUERY = <<~GRAPHQL
@@ -36,7 +36,7 @@ class CommitsByRepository
     @today = today
   end
 
-  def repositories
+  def fetch
     totals = {}
 
     each_month do |first_day, last_day|
@@ -60,7 +60,7 @@ class CommitsByRepository
       end
     end
 
-    sort_by_recent_commits(totals.values)
+    totals.values
   end
 
   private
@@ -107,21 +107,5 @@ class CommitsByRepository
 
     midpoint = first_day + ((last_day - first_day).to_i / 2)
     commit_counts(first_day, midpoint) + commit_counts(midpoint + 1, last_day)
-  end
-
-  # Orders by commits in the latest year, then the year before, and so on
-  def sort_by_recent_commits(totals)
-    years = totals
-      .flat_map { |total| total["commit_counts_by_year"].keys }
-      .uniq.sort.reverse
-
-    totals.sort_by do |total|
-      counts_by_year = total["commit_counts_by_year"]
-      [
-        *years.map { |year| -counts_by_year.fetch(year, 0) },
-        total["org"].downcase,
-        total["name"].downcase,
-      ]
-    end
   end
 end
