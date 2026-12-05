@@ -4,17 +4,19 @@
 # Usage: GH_TOKEN=<token> script/fetch_commits_by_repository <login>
 
 require "json"
-require_relative "../lib/commits_by_repository"
 require_relative "../lib/github_graphql_client"
+require_relative "../lib/repository_fetcher"
+require_relative "../lib/repository_ranker"
 
 usage = "Usage: GH_TOKEN=<token> #{$PROGRAM_NAME} <login>"
 login = ARGV.fetch(0) { abort usage }
 token = ENV.fetch("GH_TOKEN") { abort "GH_TOKEN must be set" }
 output_path = File.expand_path("../data/commits_by_repository.json", __dir__)
 
-repositories = CommitsByRepository.new(
+repositories = RepositoryFetcher.new(
   login:,
   client: GitHubGraphQLClient.new(token:),
-).repositories
+).fetch
+ranked_repositories = RepositoryRanker.new.rank(repositories)
 
-File.write(output_path, "#{JSON.pretty_generate(repositories)}\n")
+File.write(output_path, "#{JSON.pretty_generate(ranked_repositories)}\n")

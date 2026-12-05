@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-# Renders the README's repository index: a table row per category listing its
-# repositories in the order they appear in the data
 class RepositoryIndex
   class CategorisationError < StandardError; end
   class MissingMarkersError < StandardError; end
