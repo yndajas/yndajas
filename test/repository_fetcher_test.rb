@@ -48,6 +48,21 @@ describe RepositoryFetcher do
       )
     end
 
+    it "totals each repository's commits per month" do
+      client = FakeGitHubGraphQLClient.new(
+        commits_by_day: {
+          Date.new(2023, 11, 10) => { "alphagov/signon" => 4 },
+          Date.new(2024, 1, 10) => { "alphagov/signon" => 2 },
+          Date.new(2024, 1, 20) => { "alphagov/signon" => 3 },
+        },
+      )
+
+      assert_equal(
+        { "2023-11" => 4, "2024-01" => 5 },
+        fetch(client).first["commit_counts_by_month"],
+      )
+    end
+
     it "tracks each repository's first and latest commit months" do
       client = FakeGitHubGraphQLClient.new(
         commits_by_day: {

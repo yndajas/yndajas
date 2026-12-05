@@ -50,12 +50,15 @@ class RepositoryFetcher
           "url" => repository.fetch("url"),
           "commit_count" => 0,
           "commit_counts_by_year" => {},
+          "commit_counts_by_month" => {},
           "first_commit_month" => month,
           "latest_commit_month" => month,
         }
         counts_by_year = total["commit_counts_by_year"]
+        counts_by_month = total["commit_counts_by_month"]
         total["commit_count"] += commit_count
         counts_by_year[year] = counts_by_year.fetch(year, 0) + commit_count
+        counts_by_month[month] = counts_by_month.fetch(month, 0) + commit_count
         total["latest_commit_month"] = month
       end
     end
