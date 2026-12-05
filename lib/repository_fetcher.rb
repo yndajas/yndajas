@@ -2,8 +2,6 @@
 
 require "date"
 
-# Counts a GitHub user's commits to each repository, from the commit
-# contributions GitHub records on their profile
 class RepositoryFetcher
   class TooManyRepositoriesError < StandardError; end
 
