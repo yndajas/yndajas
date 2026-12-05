@@ -4,8 +4,9 @@ Check my 'simple website' for a more human bio
 
 ## Repository index
 
-Public repositories to which I've contributed commits, ordered by count per
-year. Links go to the repository root where I'm the owner and to my commits
+Public repositories to which I've contributed commits, ordered by a weighted
+commit count in which each commit counts half as much for every year of its
+age. Links go to the repository root where I'm the owner and to my commits
 elsewhere
 
 <!-- repository-index:start -->

@@ -3,46 +3,40 @@
 require "test_helper"
 require "repository_ranker"
 
-describe RepositoryRanker do
-  def repository(full_name, commit_counts_by_year)
-    owner, name = full_name.split("/")
-    {
-      "org" => owner,
-      "name" => name,
-      "commit_counts_by_year" => commit_counts_by_year,
-    }
+class StubScorer
+  def initialize(scores_by_full_name)
+    @scores_by_full_name = scores_by_full_name
   end
 
-  def full_names(repositories)
-    repositories.map do |repository|
-      "#{repository['org']}/#{repository['name']}"
+  def score(repository)
+    @scores_by_full_name.fetch("#{repository['org']}/#{repository['name']}")
+  end
+end
+
+describe RepositoryRanker do
+  def rank(scores_by_full_name)
+    repositories = scores_by_full_name.keys.map do |full_name|
+      owner, name = full_name.split("/")
+      { "org" => owner, "name" => name }
     end
+
+    RepositoryRanker.new(scorer: StubScorer.new(scores_by_full_name))
+      .rank(repositories)
+      .map { |repository| "#{repository['org']}/#{repository['name']}" }
   end
 
   describe "#rank" do
-    it "orders by the latest year's commits, then earlier years'" do
-      repositories = [
-        repository("yndajas/older", "2023" => 10),
-        repository("yndajas/recent", "2024" => 2),
-        repository("yndajas/steady", "2023" => 1, "2024" => 2),
-      ]
-
+    it "orders by score, highest first" do
       assert_equal(
-        ["yndajas/steady", "yndajas/recent", "yndajas/older"],
-        full_names(RepositoryRanker.new.rank(repositories)),
+        ["yndajas/b", "yndajas/c", "yndajas/a"],
+        rank("yndajas/a" => 1, "yndajas/b" => 3, "yndajas/c" => 2),
       )
     end
 
-    it "orders by owner, then name when commit counts match" do
-      repositories = [
-        repository("yndajas/b", "2024" => 1),
-        repository("yndajas/a", "2024" => 1),
-        repository("dxw/c", "2024" => 1),
-      ]
-
+    it "orders by owner then name when scores match" do
       assert_equal(
         ["dxw/c", "yndajas/a", "yndajas/b"],
-        full_names(RepositoryRanker.new.rank(repositories)),
+        rank("yndajas/b" => 1, "yndajas/a" => 1, "dxw/c" => 1),
       )
     end
   end

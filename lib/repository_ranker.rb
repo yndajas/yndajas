@@ -1,15 +1,17 @@
 # frozen_string_literal: true
 
-class RepositoryRanker
-  def rank(repositories)
-    years = repositories
-      .flat_map { |repository| repository["commit_counts_by_year"].keys }
-      .uniq.sort.reverse
+require "date"
+require_relative "repository_scorer"
 
+class RepositoryRanker
+  def initialize(today: Date.today, scorer: RepositoryScorer.new(today:))
+    @scorer = scorer
+  end
+
+  def rank(repositories)
     repositories.sort_by do |repository|
-      counts_by_year = repository["commit_counts_by_year"]
       [
-        *years.map { |year| -counts_by_year.fetch(year, 0) },
+        -@scorer.score(repository),
         repository["org"].downcase,
         repository["name"].downcase,
       ]
