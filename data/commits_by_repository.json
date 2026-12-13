@@ -40,11 +40,11 @@
     "org": "alphagov",
     "name": "publishing-api",
     "url": "https://github.com/alphagov/publishing-api",
-    "commit_count": 333,
+    "commit_count": 337,
     "commit_counts_by_year": {
       "2024": 40,
       "2025": 176,
-      "2026": 117
+      "2026": 121
     },
     "commit_counts_by_month": {
       "2024-07": 4,
@@ -74,7 +74,7 @@
       "2026-08": 8,
       "2026-09": 2,
       "2026-11": 23,
-      "2026-12": 1
+      "2026-12": 5
     },
     "first_commit_month": "2024-07",
     "latest_commit_month": "2026-12"
@@ -83,11 +83,11 @@
     "org": "alphagov",
     "name": "signon",
     "url": "https://github.com/alphagov/signon",
-    "commit_count": 386,
+    "commit_count": 393,
     "commit_counts_by_year": {
       "2024": 263,
       "2025": 46,
-      "2026": 77
+      "2026": 84
     },
     "commit_counts_by_month": {
       "2024-02": 9,
@@ -121,7 +121,7 @@
       "2026-09": 1,
       "2026-10": 2,
       "2026-11": 4,
-      "2026-12": 7
+      "2026-12": 14
     },
     "first_commit_month": "2024-02",
     "latest_commit_month": "2026-12"
@@ -182,10 +182,10 @@
     "org": "alphagov",
     "name": "support",
     "url": "https://github.com/alphagov/support",
-    "commit_count": 101,
+    "commit_count": 108,
     "commit_counts_by_year": {
       "2025": 32,
-      "2026": 69
+      "2026": 76
     },
     "commit_counts_by_month": {
       "2025-02": 1,
@@ -204,21 +204,22 @@
       "2026-08": 10,
       "2026-09": 6,
       "2026-10": 18,
-      "2026-11": 17
+      "2026-11": 17,
+      "2026-12": 7
     },
     "first_commit_month": "2025-02",
-    "latest_commit_month": "2026-11"
+    "latest_commit_month": "2026-12"
   },
   {
     "org": "yndajas",
     "name": "simple-website",
     "url": "https://github.com/yndajas/simple-website",
-    "commit_count": 208,
+    "commit_count": 211,
     "commit_counts_by_year": {
       "2023": 79,
       "2024": 49,
       "2025": 26,
-      "2026": 54
+      "2026": 57
     },
     "commit_counts_by_month": {
       "2023-05": 42,
@@ -245,7 +246,7 @@
       "2026-08": 1,
       "2026-09": 4,
       "2026-11": 3,
-      "2026-12": 11
+      "2026-12": 14
     },
     "first_commit_month": "2023-05",
     "latest_commit_month": "2026-12"
@@ -254,11 +255,11 @@
     "org": "alphagov",
     "name": "asset-manager",
     "url": "https://github.com/alphagov/asset-manager",
-    "commit_count": 80,
+    "commit_count": 81,
     "commit_counts_by_year": {
       "2024": 9,
       "2025": 8,
-      "2026": 63
+      "2026": 64
     },
     "commit_counts_by_month": {
       "2024-07": 3,
@@ -279,10 +280,11 @@
       "2026-07": 30,
       "2026-08": 6,
       "2026-10": 2,
-      "2026-11": 9
+      "2026-11": 9,
+      "2026-12": 1
     },
     "first_commit_month": "2024-07",
-    "latest_commit_month": "2026-11"
+    "latest_commit_month": "2026-12"
   },
   {
     "org": "dxw",
@@ -334,6 +336,72 @@
   },
   {
     "org": "alphagov",
+    "name": "transition",
+    "url": "https://github.com/alphagov/transition",
+    "commit_count": 98,
+    "commit_counts_by_year": {
+      "2024": 29,
+      "2025": 23,
+      "2026": 46
+    },
+    "commit_counts_by_month": {
+      "2024-06": 1,
+      "2024-07": 1,
+      "2024-08": 9,
+      "2024-09": 6,
+      "2024-10": 6,
+      "2024-11": 3,
+      "2024-12": 3,
+      "2025-01": 1,
+      "2025-02": 2,
+      "2025-03": 4,
+      "2025-04": 3,
+      "2025-05": 5,
+      "2025-06": 1,
+      "2025-07": 1,
+      "2025-08": 1,
+      "2025-09": 2,
+      "2025-12": 3,
+      "2026-01": 4,
+      "2026-03": 3,
+      "2026-04": 8,
+      "2026-05": 4,
+      "2026-06": 1,
+      "2026-07": 6,
+      "2026-08": 7,
+      "2026-09": 1,
+      "2026-11": 7,
+      "2026-12": 5
+    },
+    "first_commit_month": "2024-06",
+    "latest_commit_month": "2026-12"
+  },
+  {
+    "org": "alphagov",
+    "name": "govuk-content-api-docs",
+    "url": "https://github.com/alphagov/govuk-content-api-docs",
+    "commit_count": 57,
+    "commit_counts_by_year": {
+      "2024": 1,
+      "2025": 15,
+      "2026": 41
+    },
+    "commit_counts_by_month": {
+      "2024-09": 1,
+      "2025-02": 1,
+      "2025-03": 1,
+      "2025-06": 2,
+      "2025-07": 1,
+      "2025-11": 10,
+      "2026-04": 2,
+      "2026-11": 28,
+      "2026-12": 11
+    },
+    "first_commit_month": "2024-09",
+    "latest_commit_month": "2026-12"
+  },
+  {
+    "org": "alphagov",
     "name": "govuk-developer-docs",
     "url": "https://github.com/alphagov/govuk-developer-docs",
     "commit_count": 93,
@@ -363,47 +431,6 @@
     },
     "first_commit_month": "2024-02",
     "latest_commit_month": "2026-12"
-  },
-  {
-    "org": "alphagov",
-    "name": "transition",
-    "url": "https://github.com/alphagov/transition",
-    "commit_count": 93,
-    "commit_counts_by_year": {
-      "2024": 29,
-      "2025": 23,
-      "2026": 41
-    },
-    "commit_counts_by_month": {
-      "2024-06": 1,
-      "2024-07": 1,
-      "2024-08": 9,
-      "2024-09": 6,
-      "2024-10": 6,
-      "2024-11": 3,
-      "2024-12": 3,
-      "2025-01": 1,
-      "2025-02": 2,
-      "2025-03": 4,
-      "2025-04": 3,
-      "2025-05": 5,
-      "2025-06": 1,
-      "2025-07": 1,
-      "2025-08": 1,
-      "2025-09": 2,
-      "2025-12": 3,
-      "2026-01": 4,
-      "2026-03": 3,
-      "2026-04": 8,
-      "2026-05": 4,
-      "2026-06": 1,
-      "2026-07": 6,
-      "2026-08": 7,
-      "2026-09": 1,
-      "2026-11": 7
-    },
-    "first_commit_month": "2024-06",
-    "latest_commit_month": "2026-11"
   },
   {
     "org": "alphagov",
@@ -448,27 +475,41 @@
     "latest_commit_month": "2026-05"
   },
   {
-    "org": "alphagov",
-    "name": "govuk-content-api-docs",
-    "url": "https://github.com/alphagov/govuk-content-api-docs",
-    "commit_count": 54,
+    "org": "yndajas",
+    "name": "yndajas",
+    "url": "https://github.com/yndajas/yndajas",
+    "commit_count": 121,
     "commit_counts_by_year": {
-      "2024": 1,
-      "2025": 15,
-      "2026": 38
+      "2021": 44,
+      "2022": 13,
+      "2023": 4,
+      "2024": 21,
+      "2025": 4,
+      "2026": 35
     },
     "commit_counts_by_month": {
-      "2024-09": 1,
+      "2021-03": 20,
+      "2021-04": 4,
+      "2021-09": 16,
+      "2021-10": 3,
+      "2021-11": 1,
+      "2022-01": 6,
+      "2022-03": 1,
+      "2022-04": 1,
+      "2022-05": 4,
+      "2022-09": 1,
+      "2023-08": 1,
+      "2023-09": 3,
+      "2024-09": 2,
+      "2024-11": 10,
+      "2024-12": 9,
       "2025-02": 1,
-      "2025-03": 1,
-      "2025-06": 2,
-      "2025-07": 1,
-      "2025-11": 10,
-      "2026-04": 2,
-      "2026-11": 28,
-      "2026-12": 8
+      "2025-06": 3,
+      "2026-09": 1,
+      "2026-11": 23,
+      "2026-12": 11
     },
-    "first_commit_month": "2024-09",
+    "first_commit_month": "2021-03",
     "latest_commit_month": "2026-12"
   },
   {
@@ -499,40 +540,43 @@
   },
   {
     "org": "yndajas",
-    "name": "yndajas",
-    "url": "https://github.com/yndajas/yndajas",
-    "commit_count": 113,
+    "name": "mmxxvi",
+    "url": "https://github.com/yndajas/mmxxvi",
+    "commit_count": 33,
     "commit_counts_by_year": {
-      "2021": 44,
-      "2022": 13,
-      "2023": 4,
-      "2024": 21,
-      "2025": 4,
-      "2026": 27
+      "2026": 33
     },
     "commit_counts_by_month": {
-      "2021-03": 20,
-      "2021-04": 4,
-      "2021-09": 16,
-      "2021-10": 3,
-      "2021-11": 1,
-      "2022-01": 6,
-      "2022-03": 1,
-      "2022-04": 1,
-      "2022-05": 4,
-      "2022-09": 1,
-      "2023-08": 1,
-      "2023-09": 3,
-      "2024-09": 2,
-      "2024-11": 10,
-      "2024-12": 9,
-      "2025-02": 1,
-      "2025-06": 3,
-      "2026-09": 1,
-      "2026-11": 23,
-      "2026-12": 3
+      "2026-12": 33
     },
-    "first_commit_month": "2021-03",
+    "first_commit_month": "2026-12",
+    "latest_commit_month": "2026-12"
+  },
+  {
+    "org": "alphagov",
+    "name": "support-api",
+    "url": "https://github.com/alphagov/support-api",
+    "commit_count": 48,
+    "commit_counts_by_year": {
+      "2025": 11,
+      "2026": 37
+    },
+    "commit_counts_by_month": {
+      "2025-03": 1,
+      "2025-06": 6,
+      "2025-07": 1,
+      "2025-08": 3,
+      "2026-01": 1,
+      "2026-04": 9,
+      "2026-05": 1,
+      "2026-06": 1,
+      "2026-07": 5,
+      "2026-08": 5,
+      "2026-10": 12,
+      "2026-11": 2,
+      "2026-12": 1
+    },
+    "first_commit_month": "2025-03",
     "latest_commit_month": "2026-12"
   },
   {
@@ -598,32 +642,6 @@
   },
   {
     "org": "alphagov",
-    "name": "support-api",
-    "url": "https://github.com/alphagov/support-api",
-    "commit_count": 47,
-    "commit_counts_by_year": {
-      "2025": 11,
-      "2026": 36
-    },
-    "commit_counts_by_month": {
-      "2025-03": 1,
-      "2025-06": 6,
-      "2025-07": 1,
-      "2025-08": 3,
-      "2026-01": 1,
-      "2026-04": 9,
-      "2026-05": 1,
-      "2026-06": 1,
-      "2026-07": 5,
-      "2026-08": 5,
-      "2026-10": 12,
-      "2026-11": 2
-    },
-    "first_commit_month": "2025-03",
-    "latest_commit_month": "2026-11"
-  },
-  {
-    "org": "alphagov",
     "name": "whitehall",
     "url": "https://github.com/alphagov/whitehall",
     "commit_count": 147,
@@ -645,28 +663,14 @@
     "latest_commit_month": "2026-01"
   },
   {
-    "org": "yndajas",
-    "name": "wherewords",
-    "url": "https://github.com/yndajas/wherewords",
-    "commit_count": 32,
-    "commit_counts_by_year": {
-      "2026": 32
-    },
-    "commit_counts_by_month": {
-      "2026-09": 32
-    },
-    "first_commit_month": "2026-09",
-    "latest_commit_month": "2026-09"
-  },
-  {
     "org": "alphagov",
     "name": "govspeak-preview",
     "url": "https://github.com/alphagov/govspeak-preview",
-    "commit_count": 53,
+    "commit_count": 54,
     "commit_counts_by_year": {
       "2024": 11,
       "2025": 21,
-      "2026": 21
+      "2026": 22
     },
     "commit_counts_by_month": {
       "2024-05": 1,
@@ -692,10 +696,24 @@
       "2026-08": 4,
       "2026-09": 1,
       "2026-11": 5,
-      "2026-12": 1
+      "2026-12": 2
     },
     "first_commit_month": "2024-05",
     "latest_commit_month": "2026-12"
+  },
+  {
+    "org": "yndajas",
+    "name": "wherewords",
+    "url": "https://github.com/yndajas/wherewords",
+    "commit_count": 32,
+    "commit_counts_by_year": {
+      "2026": 32
+    },
+    "commit_counts_by_month": {
+      "2026-09": 32
+    },
+    "first_commit_month": "2026-09",
+    "latest_commit_month": "2026-09"
   },
   {
     "org": "dxw",
@@ -727,13 +745,40 @@
   },
   {
     "org": "alphagov",
+    "name": "gds-api-adapters",
+    "url": "https://github.com/alphagov/gds-api-adapters",
+    "commit_count": 39,
+    "commit_counts_by_year": {
+      "2024": 5,
+      "2025": 6,
+      "2026": 28
+    },
+    "commit_counts_by_month": {
+      "2024-07": 1,
+      "2024-10": 3,
+      "2024-12": 1,
+      "2025-03": 2,
+      "2025-04": 3,
+      "2025-10": 1,
+      "2026-03": 2,
+      "2026-04": 8,
+      "2026-07": 1,
+      "2026-08": 10,
+      "2026-11": 5,
+      "2026-12": 2
+    },
+    "first_commit_month": "2024-07",
+    "latest_commit_month": "2026-12"
+  },
+  {
+    "org": "alphagov",
     "name": "content-store",
     "url": "https://github.com/alphagov/content-store",
-    "commit_count": 52,
+    "commit_count": 53,
     "commit_counts_by_year": {
       "2024": 18,
       "2025": 11,
-      "2026": 23
+      "2026": 24
     },
     "commit_counts_by_month": {
       "2024-05": 3,
@@ -752,36 +797,11 @@
       "2026-04": 16,
       "2026-06": 1,
       "2026-07": 1,
-      "2026-11": 4
+      "2026-11": 4,
+      "2026-12": 1
     },
     "first_commit_month": "2024-05",
-    "latest_commit_month": "2026-11"
-  },
-  {
-    "org": "alphagov",
-    "name": "gds-api-adapters",
-    "url": "https://github.com/alphagov/gds-api-adapters",
-    "commit_count": 37,
-    "commit_counts_by_year": {
-      "2024": 5,
-      "2025": 6,
-      "2026": 26
-    },
-    "commit_counts_by_month": {
-      "2024-07": 1,
-      "2024-10": 3,
-      "2024-12": 1,
-      "2025-03": 2,
-      "2025-04": 3,
-      "2025-10": 1,
-      "2026-03": 2,
-      "2026-04": 8,
-      "2026-07": 1,
-      "2026-08": 10,
-      "2026-11": 5
-    },
-    "first_commit_month": "2024-07",
-    "latest_commit_month": "2026-11"
+    "latest_commit_month": "2026-12"
   },
   {
     "org": "yndajas",
@@ -802,28 +822,14 @@
     "latest_commit_month": "2026-12"
   },
   {
-    "org": "yndajas",
-    "name": "colour",
-    "url": "https://github.com/yndajas/colour",
-    "commit_count": 50,
-    "commit_counts_by_year": {
-      "2025": 50
-    },
-    "commit_counts_by_month": {
-      "2025-06": 50
-    },
-    "first_commit_month": "2025-06",
-    "latest_commit_month": "2025-06"
-  },
-  {
     "org": "alphagov",
     "name": "link-checker-api",
     "url": "https://github.com/alphagov/link-checker-api",
-    "commit_count": 36,
+    "commit_count": 37,
     "commit_counts_by_year": {
       "2024": 14,
       "2025": 6,
-      "2026": 16
+      "2026": 17
     },
     "commit_counts_by_month": {
       "2024-05": 1,
@@ -842,10 +848,25 @@
       "2026-06": 1,
       "2026-07": 6,
       "2026-08": 3,
-      "2026-11": 2
+      "2026-11": 2,
+      "2026-12": 1
     },
     "first_commit_month": "2024-05",
-    "latest_commit_month": "2026-11"
+    "latest_commit_month": "2026-12"
+  },
+  {
+    "org": "yndajas",
+    "name": "colour",
+    "url": "https://github.com/yndajas/colour",
+    "commit_count": 50,
+    "commit_counts_by_year": {
+      "2025": 50
+    },
+    "commit_counts_by_month": {
+      "2025-06": 50
+    },
+    "first_commit_month": "2025-06",
+    "latest_commit_month": "2025-06"
   },
   {
     "org": "alphagov",
@@ -908,6 +929,54 @@
     },
     "first_commit_month": "2024-07",
     "latest_commit_month": "2026-11"
+  },
+  {
+    "org": "alphagov",
+    "name": "govuk_sidekiq",
+    "url": "https://github.com/alphagov/govuk_sidekiq",
+    "commit_count": 30,
+    "commit_counts_by_year": {
+      "2024": 6,
+      "2025": 6,
+      "2026": 18
+    },
+    "commit_counts_by_month": {
+      "2024-05": 1,
+      "2024-07": 1,
+      "2024-09": 1,
+      "2024-12": 3,
+      "2025-01": 3,
+      "2025-04": 2,
+      "2025-08": 1,
+      "2026-03": 9,
+      "2026-04": 3,
+      "2026-07": 1,
+      "2026-11": 2,
+      "2026-12": 3
+    },
+    "first_commit_month": "2024-05",
+    "latest_commit_month": "2026-12"
+  },
+  {
+    "org": "alphagov",
+    "name": "govuk-infrastructure",
+    "url": "https://github.com/alphagov/govuk-infrastructure",
+    "commit_count": 22,
+    "commit_counts_by_year": {
+      "2025": 8,
+      "2026": 14
+    },
+    "commit_counts_by_month": {
+      "2025-03": 4,
+      "2025-04": 2,
+      "2025-11": 2,
+      "2026-07": 2,
+      "2026-08": 2,
+      "2026-11": 8,
+      "2026-12": 2
+    },
+    "first_commit_month": "2025-03",
+    "latest_commit_month": "2026-12"
   },
   {
     "org": "yndajas",
@@ -1020,52 +1089,6 @@
     },
     "first_commit_month": "2023-10",
     "latest_commit_month": "2023-10"
-  },
-  {
-    "org": "alphagov",
-    "name": "govuk-infrastructure",
-    "url": "https://github.com/alphagov/govuk-infrastructure",
-    "commit_count": 20,
-    "commit_counts_by_year": {
-      "2025": 8,
-      "2026": 12
-    },
-    "commit_counts_by_month": {
-      "2025-03": 4,
-      "2025-04": 2,
-      "2025-11": 2,
-      "2026-07": 2,
-      "2026-08": 2,
-      "2026-11": 8
-    },
-    "first_commit_month": "2025-03",
-    "latest_commit_month": "2026-11"
-  },
-  {
-    "org": "alphagov",
-    "name": "govuk_sidekiq",
-    "url": "https://github.com/alphagov/govuk_sidekiq",
-    "commit_count": 27,
-    "commit_counts_by_year": {
-      "2024": 6,
-      "2025": 6,
-      "2026": 15
-    },
-    "commit_counts_by_month": {
-      "2024-05": 1,
-      "2024-07": 1,
-      "2024-09": 1,
-      "2024-12": 3,
-      "2025-01": 3,
-      "2025-04": 2,
-      "2025-08": 1,
-      "2026-03": 9,
-      "2026-04": 3,
-      "2026-07": 1,
-      "2026-11": 2
-    },
-    "first_commit_month": "2024-05",
-    "latest_commit_month": "2026-11"
   },
   {
     "org": "alphagov",
